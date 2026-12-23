@@ -1,0 +1,6 @@
+{
+  "name": "bilingual-kaiten",
+  "description": "Marketplace for the bilingual plugin.",
+  "owner": { "name": "tallone" },
+  "plugins": [{ "name": "bilingual", "source": "./" }]
+}

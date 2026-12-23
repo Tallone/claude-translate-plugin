@@ -1,0 +1,35 @@
+{
+  "name": "bilingual",
+  "version": "0.1.0",
+  "description": "Write prompts in Chinese and send them in English; read replies with a Chinese translation under each paragraph.",
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "autoTranslatePrompt": {
+      "type": "boolean",
+      "title": "回车时自动翻译 prompt",
+      "description": "按回车时把含中文的 prompt 翻译成英文再发送，不用按 Alt+E。",
+      "default": false
+    },
+    "autoTranslateReply": {
+      "type": "boolean",
+      "title": "自动翻译回复",
+      "description": "每次回复结束后自动显示中文译文，不用按 Alt+R。",
+      "default": false
+    },
+    "model": {
+      "type": "string",
+      "title": "翻译模型",
+      "description": "翻译用的模型。",
+      "options": ["haiku", "sonnet"],
+      "default": "haiku"
+    },
+    "effort": {
+      "type": "string",
+      "title": "翻译 effort",
+      "description": "越低越快、越省。翻译用 low 就够。",
+      "options": ["low", "medium", "high"],
+      "default": "low"
+    }
+  }
+}
